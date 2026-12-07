@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>India Market Pulse</title>
+<meta name="description" content="Daily Nifty 500 buying and selling pressure, FII/DII flows, F&amp;O signals and the reasons behind each move.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+<div class="mp" id="market-pulse">
+
+  <header class="mp-hero" id="hero">
+    <div class="mp-hero-glow" aria-hidden="true"></div>
+    <div class="mp-hero-top">
+      <span class="mp-live"><span class="mp-dot" aria-hidden="true"></span>INDIA MARKET PULSE</span>
+      <span class="mp-hero-date" data-draw="hero-date" data-source="summary" data-field="day" data-row="0">—</span>
+    </div>
+    <h1 class="mp-title">What the market bought, what it dumped, and why</h1>
+    <p class="mp-headline" data-draw="hero-headline" data-source="summary" data-field="headline" data-row="0">—</p>
+    <div class="mp-hero-stats">
+      <div class="mp-mood"><span class="mp-k">Market mood</span><b data-draw="hero-mood" data-source="summary" data-field="mood" data-row="0">—</b></div>
+      <div class="mp-breadth" id="breadth">
+        <span class="mp-k"><span class="term" tabindex="0" data-tip="Breadth = how many stocks rose vs fell. An index can rise while most stocks fall if a few heavyweights carry it.">Nifty 500 breadth</span></span>
+        <div data-draw="breadth" data-source="summary">—</div>
+      </div>
+    </div>
+    <p class="mp-hero-foot">Updated every weekday at 7 PM IST after NSE publishes closing data. Educational analysis, not investment advice.</p>
+  </header>
+
+  <nav class="mp-tabs" role="tablist" aria-label="Dashboard sections">
+    <button class="mp-tab" role="tab" data-tab="overview" aria-selected="true">Overview</button>
+    <button class="mp-tab" role="tab" data-tab="buying" aria-selected="false">▲ Buying pressure</button>
+    <button class="mp-tab" role="tab" data-tab="selling" aria-selected="false">▼ Selling pressure</button>
+    <button class="mp-tab" role="tab" data-tab="flows" aria-selected="false">FII / DII flows</button>
+    <button class="mp-tab" role="tab" data-tab="fno" aria-selected="false">F&amp;O signals</button>
+    <button class="mp-tab" role="tab" data-tab="global" aria-selected="false">Global cues</button>
+    <button class="mp-tab" role="tab" data-tab="learn" aria-selected="false">Learn</button>
+  </nav>
+
+  <!-- OVERVIEW -->
+  <section class="mp-section" id="overview" data-section="overview">
+    <h2 class="mp-h2">Indices <span class="mp-sub">Point at a tile to see why it moved</span></h2>
+    <div class="mp-tiles" id="index-tiles" data-draw="index-tiles" data-source="indices"></div>
+
+    <h2 class="mp-h2">The day in four beats</h2>
+    <ol class="mp-story" id="story" data-draw="story" data-source="summary"></ol>
+
+    <h2 class="mp-h2">What moved the market <span class="mp-sub">Each driver shows its winners, its losers and the mechanism</span></h2>
+    <div class="mp-drivers" id="drivers" data-draw="drivers" data-source="drivers"></div>
+
+    <h2 class="mp-h2">Sector scoreboard <span class="mp-sub">% change, NSE sectoral indices</span></h2>
+    <div class="mp-card mp-chart" id="sector-chart" data-draw="sector-chart" data-source="sectors"></div>
+
+    <div class="mp-concept" id="concept">
+      <span class="mp-concept-tag">Concept of the day</span>
+      <h3 data-draw="concept-title" data-source="summary" data-field="concept_title" data-row="0">—</h3>
+      <p data-draw="concept-body" data-source="summary" data-field="concept" data-row="0">—</p>
+    </div>
+  </section>
+
+  <!-- BUYING -->
+  <section class="mp-section" id="buying" data-section="buying" hidden>
+    <div class="mp-section-head">
+      <h2 class="mp-h2">Top 20 under buying pressure</h2>
+      <p class="mp-explain">Nifty 500 stocks with the biggest closing gains, among those with at least ₹15 Cr of turnover. A big move on heavy turnover means buyers kept paying higher prices to get shares. Check the badge to see whether the reason is confirmed news, a sector theme, or unknown.</p>
+    </div>
+    <div class="mp-card mp-chart" id="buy-chart" data-draw="buy-chart" data-source="buying"></div>
+    <div class="mp-legend">
+      <span class="mp-badge b-news">Confirmed news</span>
+      <span class="mp-badge b-sector">Sector theme</span>
+      <span class="mp-badge b-fno">F&amp;O signal</span>
+      <span class="mp-badge b-none">No specific trigger found</span>
+    </div>
+    <div class="mp-cards" id="buy-cards" data-draw="buy-cards" data-source="buying"></div>
+  </section>
+
+  <!-- SELLING -->
+  <section class="mp-section" id="selling" data-section="selling" hidden>
+    <div class="mp-section-head">
+      <h2 class="mp-h2">Top 20 under selling pressure</h2>
+      <p class="mp-explain">Nifty 500 stocks with the biggest closing falls, among those with at least ₹15 Cr of turnover. Selling pressure means sellers had to accept lower prices to get out.</p>
+    </div>
+    <div class="mp-card mp-chart" id="sell-chart" data-draw="sell-chart" data-source="selling"></div>
+    <div class="mp-legend">
+      <span class="mp-badge b-news">Confirmed news</span>
+      <span class="mp-badge b-sector">Sector theme</span>
+      <span class="mp-badge b-fno">F&amp;O signal</span>
+      <span class="mp-badge b-none">No specific trigger found</span>
+    </div>
+    <div class="mp-cards" id="sell-cards" data-draw="sell-cards" data-source="selling"></div>
+  </section>
+
+  <!-- FLOWS -->
+  <section class="mp-section" id="flows" data-section="flows" hidden>
+    <div class="mp-section-head">
+      <h2 class="mp-h2">Institutional money flow</h2>
+      <p class="mp-explain"><span class="term" tabindex="0" data-tip="Foreign Institutional Investors: overseas funds, pension funds and banks. Their money follows global rates, the dollar and risk appetite.">FIIs</span> vs <span class="term" tabindex="0" data-tip="Domestic Institutional Investors: Indian mutual funds, insurers (LIC), pension funds. Monthly SIP inflows give them steady cash to deploy.">DIIs</span>, net buying (+) or selling (−) in the cash market, ₹ crore. Figures are provisional exchange data.</p>
+    </div>
+    <div class="mp-flow-latest" id="flow-latest" data-draw="flow-latest" data-source="flows"></div>
+    <div class="mp-card mp-chart" id="flow-chart" data-draw="flow-chart" data-source="flows"></div>
+    <div class="mp-callout">
+      <b>How to read this:</b> FIIs and DIIs often move in opposite directions. When FIIs sell (strong dollar, US yields above 5%) and DIIs absorb it, the index holds up but leadership narrows. When both buy together, rallies tend to be broad.
+    </div>
+  </section>
+
+  <!-- F&O -->
+  <section class="mp-section" id="fno" data-section="fno" hidden>
+    <div class="mp-section-head">
+      <h2 class="mp-h2">Derivatives signals</h2>
+      <p class="mp-explain">Futures &amp; options show how traders are <i>positioned</i>, not only what they traded. The key pair is price change + <span class="term" tabindex="0" data-tip="Open Interest: the number of futures/options contracts still open. Rising OI = new money entering; falling OI = positions being closed.">open interest</span> change.</p>
+    </div>
+    <div class="mp-quad" id="buildup-quad" data-draw="buildup-quad" data-source="fno"></div>
+    <div class="mp-grid2">
+      <div class="mp-card" id="pcr">
+        <h3 class="mp-h3"><span class="term" tabindex="0" data-tip="Put-Call Ratio = put open interest ÷ call open interest. Very low (&lt;0.7) can mean complacency; very high (&gt;1.3) can mean fear. Traders often read the extremes as contrarian signals.">Put-Call Ratio</span> &amp; option walls</h3>
+        <div data-draw="pcr" data-source="fno"></div>
+      </div>
+      <div class="mp-card" id="participants">
+        <h3 class="mp-h3">Who is long, who is short <span class="mp-sub">Index futures, net contracts</span></h3>
+        <div class="mp-chart" id="participants-chart" data-draw="participants-chart" data-source="participants"></div>
+      </div>
+    </div>
+    <h2 class="mp-h2">Notable build-ups</h2>
+    <div class="mp-buildup" id="buildup-list" data-draw="buildup-list" data-source="buildup"></div>
+    <div class="mp-card mp-ban" id="fno-ban" data-draw="fno-ban" data-source="fno"></div>
+  </section>
+
+  <!-- GLOBAL -->
+  <section class="mp-section" id="global" data-section="global" hidden>
+    <div class="mp-section-head">
+      <h2 class="mp-h2">Global &amp; macro cues</h2>
+      <p class="mp-explain">India doesn't trade in isolation. US yields, the dollar, crude oil and the rupee set the backdrop that FIIs react to. The impact tag shows the likely effect on Indian equities.</p>
+    </div>
+    <div class="mp-tiles" id="global-tiles" data-draw="global-tiles" data-source="global_cues"></div>
+  </section>
+
+  <!-- LEARN -->
+  <section class="mp-section" id="learn" data-section="learn" hidden>
+    <h2 class="mp-h2">Glossary</h2>
+    <div class="mp-glossary">
+      <details><summary>Buying / selling pressure</summary><p>Every trade has a buyer and a seller, so nobody "buys more" than is sold. Pressure is about <i>urgency</i>: if buyers keep accepting higher prices, the price rises. Big % moves on heavy turnover show where urgency was strongest.</p></details>
+      <details><summary>Turnover</summary><p>Rupee value traded (price × shares). A 10% move on ₹5 Cr of turnover can be one large order. The same move on ₹500 Cr is a market-wide verdict.</p></details>
+      <details><summary>Delivery %</summary><p>The share of traded quantity that was not squared off the same day and moved into demat accounts. It doesn't tell you how long buyers will hold. It does separate same-day speculation (low delivery) from trades where shares changed hands (high delivery).</p></details>
+      <details><summary>Long build-up / short build-up / short covering / long unwinding</summary><p>Price ↑ OI ↑ = new longs (bullish). Price ↓ OI ↑ = new shorts (bearish). Price ↑ OI ↓ = shorts exiting (a rally that can fade). Price ↓ OI ↓ = longs exiting (weak, but not aggressive).</p></details>
+      <details><summary>Put-Call Ratio (PCR)</summary><p>Put open interest ÷ call open interest. The strike with the most call OI often acts as resistance (call writers defend it). The strike with the most put OI often acts as support.</p></details>
+      <details><summary>F&amp;O ban</summary><p>When a stock's open interest crosses 95% of its market-wide limit, no new F&amp;O positions are allowed. It signals a crowded trade.</p></details>
+      <details><summary>Circuit / BE series</summary><p>Circuits are daily price limits. At a lower circuit there are only sellers. "BE" series stocks are trade-for-trade: every trade must be delivered, with no intraday netting.</p></details>
+      <details><summary>Repo rate &amp; NIM</summary><p>Repo is the rate at which RBI lends to banks. NIM (net interest margin) = interest earned − interest paid, as a share of assets. Repo-linked loans reprice quickly, deposits slowly.</p></details>
+      <details><summary>India VIX</summary><p>Expected Nifty volatility over the next 30 days, derived from option prices. It rises with fear and falls with calm.</p></details>
+    </div>
+    <h2 class="mp-h2">How this dashboard is built</h2>
+    <p class="mp-method" data-draw="method" data-source="summary" data-field="method" data-row="0">—</p>
+  </section>
+
+</div>
+
+
+<footer class="mp-foot">Educational analysis of NSE end-of-day data, refreshed every weekday at 7 PM IST. Prices, volumes and delivery come from NSE's official bhavcopy. Each reason links to its source. Nothing here is investment advice.</footer>
+</div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
+<script src="shim.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
