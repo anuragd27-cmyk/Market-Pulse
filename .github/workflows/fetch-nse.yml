@@ -1,0 +1,72 @@
+name: Fetch NSE bhavcopy
+
+on:
+  schedule:
+    - cron: '45 12 * * 1-5'   # 6:15 PM IST
+    - cron: '15 13 * * 1-5'   # 6:45 PM IST
+    - cron: '0 15 * * 1-5'    # 8:30 PM IST (backup)
+  workflow_dispatch:
+    inputs:
+      date:
+        description: 'Trading date as DDMMYYYY (blank = today)'
+        required: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: fetch-bhavcopy
+  cancel-in-progress: false
+
+jobs:
+  fetch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download the file
+        env:
+          INPUT_DATE: ${{ github.event.inputs.date }}
+        run: |
+          D="${INPUT_DATE:-$(TZ=Asia/Kolkata date +%d%m%Y)}"
+          YMD="${D:4:4}${D:2:2}${D:0:2}"
+          mkdir -p data/raw
+          OUT="data/raw/sec_bhavdata_full_${D}.csv"
+          if [ -s "$OUT" ]; then echo "Already saved: $OUT"; exit 0; fi
+          UA="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
+          ok=0
+          for i in 1 2 3 4 5 6; do
+            rm -f cookies.txt
+            curl -s -A "$UA" -c cookies.txt -o /dev/null --max-time 30 "https://www.nseindia.com/" || true
+            CODE=$(curl -s -A "$UA" -b cookies.txt -e "https://www.nseindia.com/all-reports" \
+              -o "$OUT.tmp" -w "%{http_code}" --max-time 60 \
+              "https://nsearchives.nseindia.com/products/content/sec_bhavdata_full_${D}.csv" || true)
+            echo "NSE try $i: HTTP $CODE"
+            if head -c 10 "$OUT.tmp" 2>/dev/null | grep -q "SYMBOL"; then
+              mv "$OUT.tmp" "$OUT"; ok=1; echo "Saved NSE file"; break
+            fi
+            sleep 120
+          done
+          if [ "$ok" = 0 ]; then
+            BOUT="data/raw/bse_bhavcopy_${D}.csv"
+            CODE=$(curl -s -A "$UA" -e "https://www.bseindia.com/" -o "$BOUT.tmp" -w "%{http_code}" --max-time 60 \
+              "https://www.bseindia.com/download/BhavCopy/Equity/BhavCopy_BSE_CM_0_0_0_${YMD}_F_0000.CSV" || true)
+            echo "BSE: HTTP $CODE"
+            if head -c 300 "$BOUT.tmp" 2>/dev/null | grep -q "TradDt"; then
+              mv "$BOUT.tmp" "$BOUT"; echo "Saved BSE file"
+            else
+              echo "No file yet (holiday, not published, or blocked)"
+            fi
+          fi
+          rm -f data/raw/*.tmp cookies.txt
+
+      - name: Save to repo
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add data/raw
+          if git diff --cached --quiet; then echo "Nothing new to save"; exit 0; fi
+          git commit -m "Add exchange end-of-day file"
+          git pull --rebase -q origin main
+          git push
