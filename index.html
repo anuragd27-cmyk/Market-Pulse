@@ -13,11 +13,13 @@
 <div class="wrap">
 <div class="mp" id="market-pulse">
 
+  <div class="mp-rbar" id="report-bar" aria-label="Choose a report"></div>
+
   <header class="mp-hero" id="hero">
     <div class="mp-hero-glow" aria-hidden="true"></div>
     <div class="mp-hero-top">
       <span class="mp-live"><span class="mp-dot" aria-hidden="true"></span>INDIA MARKET PULSE</span>
-      <span class="mp-hero-date" data-draw="hero-date" data-source="summary" data-field="day" data-row="0">—</span>
+      <span class="mp-hero-meta"><span class="mp-kindtag k-daily" data-draw="hero-kind">Daily report</span><span class="mp-hero-date" data-draw="hero-date" data-source="summary" data-field="day" data-row="0">—</span></span>
     </div>
     <h1 class="mp-title">What the market bought, what it dumped, and why</h1>
     <p class="mp-headline" data-draw="hero-headline" data-source="summary" data-field="headline" data-row="0">—</p>
@@ -28,7 +30,7 @@
         <div data-draw="breadth" data-source="summary">—</div>
       </div>
     </div>
-    <p class="mp-hero-foot">Updated every weekday at 7 PM IST after NSE publishes closing data. Educational analysis, not investment advice.</p>
+    <p class="mp-hero-foot" data-kind-text data-weekly="Weekly report: the five sessions added up, published every Saturday at 1 AM IST. Educational analysis, not investment advice." data-monthly="Monthly report: the whole month added up, published on the first Saturday of the next month at 2 AM IST. Educational analysis, not investment advice.">Updated every weekday at 7 PM IST after NSE publishes closing data. Educational analysis, not investment advice.</p>
   </header>
 
   <nav class="mp-tabs" role="tablist" aria-label="Dashboard sections">
@@ -46,7 +48,7 @@
     <h2 class="mp-h2">Indices <span class="mp-sub">Point at a tile to see why it moved</span></h2>
     <div class="mp-tiles" id="index-tiles" data-draw="index-tiles" data-source="indices"></div>
 
-    <h2 class="mp-h2">The day in four beats</h2>
+    <h2 class="mp-h2" data-kind-text data-weekly="The week in four beats" data-monthly="The month in four beats">The day in four beats</h2>
     <ol class="mp-story" id="story" data-draw="story" data-source="summary"></ol>
 
     <h2 class="mp-h2">What moved the market <span class="mp-sub">Each driver shows its winners, its losers and the mechanism</span></h2>
@@ -56,7 +58,7 @@
     <div class="mp-card mp-chart" id="sector-chart" data-draw="sector-chart" data-source="sectors"></div>
 
     <div class="mp-concept" id="concept">
-      <span class="mp-concept-tag">Concept of the day</span>
+      <span class="mp-concept-tag" data-kind-text data-weekly="Concept of the week" data-monthly="Concept of the month">Concept of the day</span>
       <h3 data-draw="concept-title" data-source="summary" data-field="concept_title" data-row="0">—</h3>
       <p data-draw="concept-body" data-source="summary" data-field="concept" data-row="0">—</p>
     </div>
@@ -66,7 +68,7 @@
   <section class="mp-section" id="buying" data-section="buying" hidden>
     <div class="mp-section-head">
       <h2 class="mp-h2">Top 20 under buying pressure</h2>
-      <p class="mp-explain">Nifty 500 stocks with the biggest closing gains, among those with at least ₹15 Cr of turnover. A big move on heavy turnover means buyers kept paying higher prices to get shares. Check the badge to see whether the reason is confirmed news, a sector theme, or unknown.</p>
+      <p class="mp-explain" data-kind-text data-weekly="Nifty 500 stocks with the biggest gains over the week (last close vs the previous week's close), among those averaging at least ₹15 Cr of turnover a day. Turnover and volume are weekly totals. A steady climb across several sessions shows sustained demand, not a one-day spike." data-monthly="Nifty 500 stocks with the biggest gains over the month (last close vs the previous month's close), among those averaging at least ₹15 Cr of turnover a day. Turnover and volume are monthly totals. Moves this long usually reflect a change in the story: earnings, policy or a sector re-rating.">Nifty 500 stocks with the biggest closing gains, among those with at least ₹15 Cr of turnover. A big move on heavy turnover means buyers kept paying higher prices to get shares. Check the badge to see whether the reason is confirmed news, a sector theme, or unknown.</p>
     </div>
     <div class="mp-card mp-chart" id="buy-chart" data-draw="buy-chart" data-source="buying"></div>
     <div class="mp-legend">
@@ -82,7 +84,7 @@
   <section class="mp-section" id="selling" data-section="selling" hidden>
     <div class="mp-section-head">
       <h2 class="mp-h2">Top 20 under selling pressure</h2>
-      <p class="mp-explain">Nifty 500 stocks with the biggest closing falls, among those with at least ₹15 Cr of turnover. Selling pressure means sellers had to accept lower prices to get out.</p>
+      <p class="mp-explain" data-kind-text data-weekly="Nifty 500 stocks with the biggest falls over the week (last close vs the previous week's close), among those averaging at least ₹15 Cr of turnover a day. Turnover and volume are weekly totals." data-monthly="Nifty 500 stocks with the biggest falls over the month (last close vs the previous month's close), among those averaging at least ₹15 Cr of turnover a day. Turnover and volume are monthly totals.">Nifty 500 stocks with the biggest closing falls, among those with at least ₹15 Cr of turnover. Selling pressure means sellers had to accept lower prices to get out.</p>
     </div>
     <div class="mp-card mp-chart" id="sell-chart" data-draw="sell-chart" data-source="selling"></div>
     <div class="mp-legend">
@@ -159,10 +161,11 @@
 </div>
 
 
-<footer class="mp-foot">Educational analysis of NSE end-of-day data, refreshed every weekday at 7 PM IST. Prices, volumes and delivery come from NSE's official bhavcopy. Each reason links to its source. Nothing here is investment advice.</footer>
+<footer class="mp-foot">Educational analysis of NSE end-of-day data. Daily reports every weekday at 7 PM IST, weekly reports on Saturdays at 1 AM IST, monthly reports on the first Saturday of each month at 2 AM IST. Prices, volumes and delivery come from NSE's official bhavcopy. Each reason links to its source. Nothing here is investment advice.</footer>
 </div>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/d3/7.9.0/d3.min.js"></script>
 <script src="shim.js"></script>
 <script src="app.js"></script>
+<script src="calendar.js"></script>
 </body>
 </html>

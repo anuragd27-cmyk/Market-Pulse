@@ -38,7 +38,7 @@
     el.replaceChildren();
     if (r.status === 'loading') { el.classList.add('dash-skeleton'); return null; }
     el.classList.remove('dash-skeleton');
-    if (r.status === 'error' || r.status === 'missing') { el.append(h('div', 'mp-fail', 'This part failed to load. The daily data file may be missing.')); }
+    if (r.status === 'error' || r.status === 'missing') { el.append(h('div', 'mp-fail', 'This part failed to load. The report file may be missing.')); }
     else if (placeholder !== false) { el.textContent = '—'; }
     return null;
   }
@@ -61,6 +61,16 @@
     if (x + w > r.width) x = Math.max(4, evt.clientX - r.left - w - 14);
     tip.style.left = x + 'px'; tip.style.top = y + 'px';
   }
+  function kind() { try { return dash.report().kind || 'daily'; } catch (e) { return 'daily'; } }
+  var PER = {
+    daily: { when: 'today', prev: 'prev', vol: 'Number of shares traded on NSE today.',
+      deliv: 'Share of traded quantity taken into demat accounts rather than squared off the same day. Low = mostly speculative day trading; high = shares actually changed hands.' },
+    weekly: { when: 'over the week', prev: 'prev week', vol: 'Total shares traded on NSE over the week.',
+      deliv: 'Delivery % for the whole week: shares taken into demat ÷ shares traded, across all sessions. Low = mostly day trading; high = shares actually changed hands.' },
+    monthly: { when: 'over the month', prev: 'prev month', vol: 'Total shares traded on NSE over the month.',
+      deliv: 'Delivery % for the whole month: shares taken into demat ÷ shares traded, across all sessions. Low = mostly day trading; high = shares actually changed hands.' }
+  };
+  function per() { return PER[kind()] || PER.daily; }
   function basisClass(b) {
     b = String(b || '').toLowerCase();
     if (b.indexOf('confirmed') > -1) return 'b-news';
@@ -83,6 +93,10 @@
 
   // ---------- hero ----------
   dash.draw('hero-date', function (el) { field('summary', el, 'day'); });
+  dash.draw('hero-kind', function (el) {
+    var k = kind(); el.textContent = k === 'weekly' ? 'Weekly report' : k === 'monthly' ? 'Monthly report' : 'Daily report';
+    el.className = 'mp-kindtag k-' + k;
+  });
   dash.draw('hero-headline', function (el) { field('summary', el, 'headline'); });
   dash.draw('hero-mood', function (el) { field('summary', el, 'mood'); });
   dash.draw('concept-title', function (el) { field('summary', el, 'concept_title'); });
@@ -235,7 +249,7 @@
         idb.append(mark(h('div', 's-sym', r.symbol), id, 'symbol', i), mark(h('div', 's-name', r.name), id, 'name', i));
         var mv = h('div', 's-move');
         mv.append(mark(h('div', 's-pct ' + dir(r.pct), pct(r.pct)), id, 'pct', i));
-        var pr = h('div', 's-price'); pr.append(document.createTextNode('₹'), mark(h('span', null, inr(r.close, 2)), id, 'close', i), document.createTextNode(' · prev ₹'), mark(h('span', null, inr(r.prev_close, 2)), id, 'prev_close', i));
+        var pr = h('div', 's-price'); pr.append(document.createTextNode('₹'), mark(h('span', null, inr(r.close, 2)), id, 'close', i), document.createTextNode(' · ' + per().prev + ' ₹'), mark(h('span', null, inr(r.prev_close, 2)), id, 'prev_close', i));
         mv.append(pr);
         top.append(idb, mv); c.append(top);
         var tags = h('div', 's-tags');
@@ -246,12 +260,12 @@
         var tech = h('div', 's-tech'); tech.append(h('b', null, 'Technical read: '), mark(h('span', null, r.tech), id, 'tech', i));
         c.append(tech);
         var met = h('div', 's-metrics');
-        var m1 = h('div', 's-metric'); m1.tabIndex=0;m1.setAttribute('data-tip', 'Rupee value traded today. Higher turnover = more money behind the move, so it is less likely to be noise.');
+        var m1 = h('div', 's-metric'); m1.tabIndex=0;m1.setAttribute('data-tip', 'Rupee value traded ' + per().when + '. Higher turnover = more money behind the move, so it is less likely to be noise.');
         var v1 = h('div', 'm-v'); v1.append(document.createTextNode('₹'), mark(h('span', null, inr(r.turnover_cr, 1)), id, 'turnover_cr', i), document.createTextNode(' Cr'));
         m1.append(h('div', 'm-k', 'Turnover ⓘ'), v1);
-        var m2 = h('div', 's-metric'); m2.tabIndex=0;m2.setAttribute('data-tip', 'Number of shares traded on NSE today.');
+        var m2 = h('div', 's-metric'); m2.tabIndex=0;m2.setAttribute('data-tip', per().vol);
         m2.append(h('div', 'm-k', 'Volume ⓘ'), mark(h('div', 'm-v', inr(r.volume, 0)), id, 'volume', i));
-        var m3 = h('div', 's-metric'); m3.tabIndex=0;m3.setAttribute('data-tip', 'Share of traded quantity taken into demat accounts rather than squared off the same day. Low = mostly speculative day trading; high = shares actually changed hands.');
+        var m3 = h('div', 's-metric'); m3.tabIndex=0;m3.setAttribute('data-tip', per().deliv);
         var dv = num(r.delivery_pct);
         var v3 = dv === null ? h('div', 'm-v', 'n/a') : mark(h('div', 'm-v', inr(dv, 2) + '%'), id, 'delivery_pct', i);
         var bar = h('div', 's-dbar'); var bs = h('span'); bs.style.width = (dv || 0) + '%'; bar.append(bs);
