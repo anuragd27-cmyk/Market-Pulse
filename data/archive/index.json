@@ -31,6 +31,14 @@
    "headline": "Nifty rose 0.79% to 25,922 and Sensex 765 points to 84,605 as a 5% fall in Brent crude lifted banks and autos after a gap-down open, but the rally was narrow: 232 Nifty 500 stocks rose and 261 fell."
   }
  ],
- "weekly": [],
+ "weekly": [
+  {
+   "id": "2026-12-07",
+   "start": "2026-12-07",
+   "end": "2026-12-11",
+   "label": "Week of 7–11 December 2026",
+   "headline": "Nifty gained 0.87% to 25,922 as IT's 3.9% rally and Friday's crude slide outweighed a Fed-driven Thursday sell-off, but the Nifty 500 split almost evenly (249 up, 247 down) while FIIs sold ₹1,593 Cr and DIIs bought ₹22,786 Cr."
+  }
+ ],
  "monthly": []
 }
