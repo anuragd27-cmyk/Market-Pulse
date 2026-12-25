@@ -1,0 +1,1199 @@
+{
+ "summary": [
+  {
+   "kind": "weekly",
+   "date": "2026-12-24",
+   "period_start": "2026-12-21",
+   "period_end": "2026-12-24",
+   "day": "Week of 21–24 December 2026",
+   "headline": "Nifty fell 1.74% to 25,280.4 and Sensex 1.76% in a four-day Christmas week as FIIs sold ₹13,805 Cr; PSU banks (−3.6%) and IT (−3.4%) led the fall, the Midcap 100 lost 2.55%, and 397 Nifty 500 stocks fell against 99 that rose.",
+   "mood": "Broad risk-off",
+   "breadth_up": 99,
+   "breadth_down": 397,
+   "story": [
+    "Mon–Tue: state banks slumped (PSU Bank −4.3% on Monday) as the bill to lift foreign ownership to 49% headed to a committee; GQG's ₹11,000 Cr exit from Adani Enterprises made Monday's FII sale ₹9,430 Cr; an IIFL tax notice and the Finance Minister's gold-loan remarks hit lenders; and Brent near $90 with US yields above 5% pushed Nifty to 25,465.",
+    "Wed: relief. Brent fell 3.5% after Trump ruled out immediate strikes on Iran, smallcaps rose 1.22% and e-bus makers jumped on Delhi's plan for 6,130 more buses, but IT fell for a second day after the US House passed a chip-export bill.",
+    "Thu: hot US core inflation (3.4%) revived Fed-hike bets; IT fell 2.38% and FMCG 2.09%, and Nifty closed near the day's low at 25,280. Friday 25 Dec was the Christmas holiday, so the week had four sessions, all covered by NSE files and daily reports.",
+    "Net result: a broad retreat with stock-specific winners. Belrise (+21.6%), SJVN (+16.2%) and Jubilant Ingrevia (+14.9%) rose on deals and projects, while gold-loan lenders (Capri Global −16.2%), clean-energy makers and IT fell; DIIs bought ₹13,358 Cr, almost matching FII selling."
+   ],
+   "concept_title": "Low-delivery spikes: why one-day jumps often fade",
+   "concept": "Delivery % is the share of traded shares actually taken into demat accounts rather than squared off the same day. Shipping Corporation rose 12.9% on Tuesday with only 4.7% delivery and gave back 6.2% the next day; SJVN's 20% jump came with about 10% delivery and it fell 8% on Thursday. When almost all buyers are day traders, there is little lasting demand once the headline cools, so low-delivery spikes are fragile. Steady rises on high delivery (Sai Life, 48%) point to investors building positions.",
+   "method": "Weekly report. Universe: Nifty 500 (official NSE list). Buying/selling pressure: the 20 stocks with the largest % gains/falls from the previous week's close to this week's last close, among those averaging at least ₹15 Cr of NSE turnover a day. Volume and turnover are weekly totals; delivery % is shares delivered ÷ shares traded across the week. Data from NSE's official end-of-day files saved in this site's repo; reasons from news reports, each linked. All four sessions (21–24 Dec) had an NSE file and a daily report; 25 Dec was an NSE holiday (Christmas). Bosch (−95.1% unadjusted) is excluded from the selling list because 23 Dec was the ex-date of its 1:5 split and 3:1 bonus (each share became 20); adjusted, it fell about 1.9% for the week, so the selling list has 19 stocks. Nifty IT's weekly change is compounded from the four daily reports' closes. Sectors are shown only where all four daily reports covered them. The 24 Dec FII/DII figures are provisional exchange data confirmed by two sources (Tapetide, Upstox). US closes are for Thursday 24 Dec; Dollar Index, Brent, gold and the US 10-year yield are shown without a weekly % where sources disagreed or no closing figure was found.",
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/raw"
+  }
+ ],
+ "buying": [
+  {
+   "symbol": "BELRISE",
+   "name": "Belrise Industries",
+   "sector": "Auto components / aerospace",
+   "prev_close": 242.23,
+   "close": 294.64,
+   "pct": 21.64,
+   "volume": 254855828,
+   "turnover_cr": 7017.64,
+   "delivery_pct": 11.18,
+   "theme": "Aercal aerospace buy, record high",
+   "basis": "Confirmed news",
+   "why": "After the previous Friday's close Belrise agreed, through a UK unit, to buy Spain's AE Group (Aercal) for about €90.8 million (~₹900 Cr) in cash, its largest deal and a step into aerospace parts; JM Financial kept Buy and raised its target to ₹315 from ₹294. Almost all of the weekly gain came on Monday (+15.5%); the stock then held the jump and added 3.5% on Thursday with no new news, so this was one story that stuck rather than a fade.",
+   "tech": "Monday's +15.5% came on ₹4,323 Cr of turnover with only 9% delivery; later days were quieter (₹570–1,503 Cr) with delivery rising to 17–25%. Weekly delivery of 11.2% says most of the ₹7,018 Cr traded was short-term money.",
+   "source": "https://www.business-standard.com/markets/news/belrise-share-price-zooms-14-as-aercal-s-acquisition-could-boost-aerospace-ambition-126122100241_1.html",
+   "rank": 1
+  },
+  {
+   "symbol": "SJVN",
+   "name": "SJVN",
+   "sector": "Power / hydro PSU",
+   "prev_close": 53.54,
+   "close": 62.2,
+   "pct": 16.17,
+   "volume": 430240777,
+   "turnover_cr": 2715.28,
+   "delivery_pct": 9.99,
+   "theme": "Nepal hydro project, then a clarification",
+   "basis": "Confirmed news",
+   "why": "On 22 Dec the Prime Ministers of India and Nepal laid the foundation stone of SJVN's 669 MW Lower Arun hydro project (₹5,792 Cr), and reports of a 700 MW Tamil Nadu renewable-plus-storage deal added to the story: the stock hit its 20% upper circuit and rose another 6% on Wednesday. On Thursday SJVN said in a filing that it is only an intermediary buyer on the Tamil Nadu and Panipat battery projects and that the 550 MW power purchase agreement is not yet signed, and the stock fell 8% — a rally with a partial reversal.",
+   "tech": "Flat on Monday on just ₹13 Cr, then ₹1,443 Cr and ₹1,069 Cr of turnover on the two up days with only 8–10% delivery. Weekly delivery of 10% marks this as a trading frenzy rather than long-term buying, which is why the clarification knocked it back so quickly.",
+   "source": "https://www.businesstoday.in/markets/stocks/story/sjvn-shares-jump-nearly-7-heres-what-triggered-the-upmove-574885-2026-12-22",
+   "rank": 2
+  },
+  {
+   "symbol": "JUBLINGREA",
+   "name": "Jubilant Ingrevia",
+   "sector": "Specialty chemicals",
+   "prev_close": 576.7,
+   "close": 662.4,
+   "pct": 14.86,
+   "volume": 34636688,
+   "turnover_cr": 2286.68,
+   "delivery_pct": 8.02,
+   "theme": "₹7,000 Cr 15-year supply contract",
+   "basis": "Confirmed news",
+   "why": "After the close on 23 Dec the company disclosed a 15-year exclusive contract to make a high-value specialty molecule for an unnamed global personal-care company, expected to bring more than ₹7,000 Cr of revenue once production starts — large against a market value of about ₹10,500 Cr. The stock jumped 14.9% on Thursday; earlier it had slipped 3.5% on Tuesday with the chemicals sell-off, so the whole weekly gain is one re-rating day.",
+   "tech": "₹2,217 Cr of the week's ₹2,287 Cr turnover came on Thursday, at just 6.6% delivery against 42–59% on the quiet days: the market re-priced the stock in one session, mostly through traders.",
+   "source": "https://upstox.com/news/market-news/stocks/jubilant-ingrevia-shares-jump-19-15-year-personal-care-deal-to-generate-over-7-000-crore-in-revenue/article-205586/",
+   "rank": 3
+  },
+  {
+   "symbol": "JBMA",
+   "name": "JBM Auto",
+   "sector": "Auto / electric buses",
+   "prev_close": 429.2,
+   "close": 480.45,
+   "pct": 11.94,
+   "volume": 29996731,
+   "turnover_cr": 1428.52,
+   "delivery_pct": 9.83,
+   "theme": "Delhi plans 6,130 more e-buses",
+   "basis": "Confirmed news",
+   "why": "Delhi's transport department told the Assembly on 23 Dec it plans to add more than 6,130 electric buses by FY2028-29 under PM E-Drive. JBM's EV arm already has an order book of about 10,000 e-buses, so traders bet on more Delhi orders and the stock hit its 20% upper circuit, though no new order was announced. It had been near 52-week lows earlier in the week and gave back 2.4% on Thursday.",
+   "tech": "Down 0.5% and 3.9% on ₹16–21 Cr of turnover, then +20% on ₹856 Cr with 9% delivery and −2.4% on ₹536 Cr. A single policy-headline spike; weekly delivery of 9.8% shows it was driven by short-term trading.",
+   "source": "https://www.businesstoday.in/markets/stocks/story/jbm-auto-olectra-greentech-ltd-shares-rallied-19-today-heres-why-575216-2026-12-23",
+   "rank": 4
+  },
+  {
+   "symbol": "ENGINERSIN",
+   "name": "Engineers India",
+   "sector": "PSU engineering services",
+   "prev_close": 303.4,
+   "close": 333.65,
+   "pct": 9.97,
+   "volume": 40170344,
+   "turnover_cr": 1326.16,
+   "delivery_pct": 26.63,
+   "theme": "52-week high, no disclosed trigger",
+   "basis": "No specific trigger found",
+   "why": "No order win, filing or brokerage note explaining the move was found. It jumped 7.3% on Monday on almost five times its usual volume, against a weak day for state-run stocks, and hit a 52-week high on Thursday; PSU names with project news (SJVN, Shipping Corporation) were in favour this week, but no report linked Engineers India to that theme.",
+   "tech": "Two up legs (Mon +7.3%, Thu +2.8%) with small dips in between. Weekly delivery of 26.6% is higher than most gainers here, suggesting some position-building alongside trading.",
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/raw",
+   "rank": 5
+  },
+  {
+   "symbol": "STLTECH",
+   "name": "Sterlite Technologies",
+   "sector": "Optical fibre / telecom",
+   "prev_close": 531.85,
+   "close": 577.2,
+   "pct": 8.53,
+   "volume": 4402416,
+   "turnover_cr": 239.61,
+   "delivery_pct": null,
+   "theme": "Steady rebound after December slide",
+   "basis": "No specific trigger found",
+   "why": "No company news was found this week. The stock had fallen in early December on profit-taking and worries that global AI and data-centre spending could slow, after a roughly 477% rise in 2026; this week it rose on all four days without a reported catalyst.",
+   "tech": "Four gains in a row (+0.8%, +0.8%, +3.7%, +3.1%) on ₹50–74 Cr a day: steady buying rather than a spike. It trades in the BE (trade-for-trade) series, where every trade is settled by delivery, so the file reports no separate delivery %.",
+   "source": "https://www.kotakneo.com/news/stocks/sterlite-technologies-shares-decline-over-4-after-477-surge-so-far-this-year-ai-spending-concerns-weigh/",
+   "rank": 6
+  },
+  {
+   "symbol": "INOXWIND",
+   "name": "Inox Wind",
+   "sector": "Wind turbines",
+   "prev_close": 49.0,
+   "close": 52.83,
+   "pct": 7.82,
+   "volume": 108868679,
+   "turnover_cr": 556.27,
+   "delivery_pct": 26.72,
+   "theme": "Bounce from deep lows, no news",
+   "basis": "No specific trigger found",
+   "why": "No order or filing was found; the stock is still down about 61% this year and green-energy trackers described it as searching for a bottom. Peer Suzlon fell 7.4% in the same week, so this was not a sector move.",
+   "tech": "Down on Monday, then three gains as turnover climbed from ₹50 Cr to ₹264 Cr on Thursday while delivery fell to 19%: the bounce drew traders more than long-term holders.",
+   "source": "https://www.saurenergy.com/solar-energy-news/indian-green-stocks-dec-22-green-pack-searches-for-a-bottom-and-bounce-12936740",
+   "rank": 7
+  },
+  {
+   "symbol": "POLYMED",
+   "name": "Poly Medicure",
+   "sector": "Medical devices",
+   "prev_close": 1834.2,
+   "close": 1970.3,
+   "pct": 7.42,
+   "volume": 1921539,
+   "turnover_cr": 370.73,
+   "delivery_pct": 31.3,
+   "theme": "Motilal Oswal initiates with Buy",
+   "basis": "Confirmed news",
+   "why": "Motilal Oswal started coverage on 22 Dec with a Buy rating and a Street-high target of ₹2,360, citing under-served dialysis demand in India and about 21% yearly revenue growth over FY26–29. The company was also meeting investors from 21 to 23 Dec. It extends an 18% rise in the previous week.",
+   "tech": "Three up days (+2.8%, +2.2%, +3.8%) and a small dip on Thursday. Delivery of 31% across the week fits institutional accumulation after a new broker Buy call.",
+   "source": "https://www.airnews.in/articles/d2a9cdba13-poly-medicure-shares-gain-2-to-1-919-9-as-motilal-oswal-initiates-coverage-with-2-360-target",
+   "rank": 8
+  },
+  {
+   "symbol": "AEGISLOG",
+   "name": "Aegis Logistics",
+   "sector": "Oil & gas logistics",
+   "prev_close": 1468.6,
+   "close": 1576.6,
+   "pct": 7.35,
+   "volume": 4505394,
+   "turnover_cr": 688.38,
+   "delivery_pct": 30.21,
+   "theme": "All-time high on Singapore expansion",
+   "basis": "No specific trigger found",
+   "why": "No new announcement was found this week. The stock hit an all-time high on 23 Dec (+6.2%), extending a rally that followed board approval earlier in December to invest up to US$600 million in a new Singapore subsidiary for storage and terminal operations.",
+   "tech": "Nearly the whole gain came on Wednesday, on ₹342 Cr of turnover against about ₹100 Cr on other days. Weekly delivery of 30% suggests investors, not only traders, were buying.",
+   "source": "https://insights.dsij.in/dsijarticledetail/aegis-logistics-pours-usd-600m-into-singapore-arm-for-global-push-can-it-sustain-its-62-rally",
+   "rank": 9
+  },
+  {
+   "symbol": "LAURUSLABS",
+   "name": "Laurus Labs",
+   "sector": "Pharma / CDMO",
+   "prev_close": 2719.7,
+   "close": 2916.0,
+   "pct": 7.22,
+   "volume": 11972240,
+   "turnover_cr": 3383.85,
+   "delivery_pct": 32.1,
+   "theme": "Jefferies upgrade, 'capex king'",
+   "basis": "Confirmed news",
+   "why": "Jefferies upgraded Laurus to Buy from Hold on 22 Dec and raised its target to ₹3,350 from ₹2,100, calling it a 'capex king' with a long runway in contract manufacturing (CDMO) and peptides, and raising FY27–29 earnings estimates by 9–39%. The call also lifted other CDMO names (Sai Life, Cohance) this week.",
+   "tech": "+6.3% on Tuesday on ₹1,689 Cr of turnover, then small gains that held the move. Weekly delivery of 32% points to institutional buying after the upgrade.",
+   "source": "https://www.businesstoday.in/markets/stocks/story/laurus-labs-shares-jump-5-why-jefferies-raises-target-price-on-multibagger-stock-by-60-574873-2026-12-22",
+   "rank": 10
+  },
+  {
+   "symbol": "FIRSTCRY",
+   "name": "Brainbees Solutions (FirstCry)",
+   "sector": "Consumer internet – kids retail",
+   "prev_close": 160.47,
+   "close": 171.86,
+   "pct": 7.1,
+   "volume": 13091882,
+   "turnover_cr": 220.51,
+   "delivery_pct": 26.75,
+   "theme": "Brokerage turns bullish",
+   "basis": "Confirmed news",
+   "why": "On 23 Dec a brokerage turned bullish on FirstCry's growth and margin improvement, and the stock rose 3.9% that day; the report did not give the broker's target. The stock had fallen nearly 80% from its record high, so even modest positive calls draw buyers; no other news was found for the rest of the week.",
+   "tech": "Up on all four days (+2.4%, +0.3%, +3.9%, +0.4%) on ₹31–85 Cr a day; weekly delivery of 26.8% shows a mix of trading and position-building.",
+   "source": "https://univest.in/blogs/firstcry-shares-jump-4-percent-bullish-call-brokerage-eyes-growth-margin-improvement-price-valuation-levels-december-23-2026",
+   "rank": 11
+  },
+  {
+   "symbol": "GMDCLTD",
+   "name": "Gujarat Mineral Development Corp",
+   "sector": "Mining / PSU",
+   "prev_close": 432.2,
+   "close": 461.85,
+   "pct": 6.86,
+   "volume": 45496967,
+   "turnover_cr": 2145.67,
+   "delivery_pct": 6.04,
+   "theme": "China rare-earth curb talk",
+   "basis": "Confirmed news",
+   "why": "Reuters reported on 23 Dec, citing unnamed sources, that China is considering wider rare-earth export curbs, possibly a ban. GMDC is developing a rare-earth project at Ambadungar in Gujarat, so traders bought it as a potential non-Chinese supplier and it rose 7.5% on Thursday (as much as 13% intraday).",
+   "tech": "Quiet for three days (₹13–57 Cr), then ₹2,047 Cr of turnover on Thursday at only 4% delivery: a headline-driven speculative spike rather than investor accumulation.",
+   "source": "https://www.equitypandit.com/gmdc-shares-jump-13-as-china-rare-earth-curb-talk-grows/",
+   "rank": 12
+  },
+  {
+   "symbol": "ACUTAAS",
+   "name": "Acutaas Chemicals",
+   "sector": "Pharma intermediates / CDMO",
+   "prev_close": 4253.6,
+   "close": 4540.0,
+   "pct": 6.73,
+   "volume": 2652859,
+   "turnover_cr": 1175.38,
+   "delivery_pct": 36.9,
+   "theme": "Steady climb, no disclosed catalyst",
+   "basis": "No specific trigger found",
+   "why": "No company news was found. It rose on all four days while contract-manufacturing and pharma-intermediate names were in favour after Jefferies' Laurus upgrade, but no report linked Acutaas's own move to it.",
+   "tech": "Four up days (+2.4%, +2.0%, +1.8%, +0.3%) on ₹164–373 Cr a day, with 36.9% delivery: steady accumulation rather than one spike.",
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/raw",
+   "rank": 13
+  },
+  {
+   "symbol": "SAILIFE",
+   "name": "Sai Life Sciences",
+   "sector": "Pharma / CDMO",
+   "prev_close": 2112.3,
+   "close": 2250.6,
+   "pct": 6.55,
+   "volume": 3257319,
+   "turnover_cr": 706.29,
+   "delivery_pct": 47.9,
+   "theme": "CDMO names in favour",
+   "basis": "Sector theme",
+   "why": "No company news was found. The contract research and manufacturing firm rose with other CDMO stocks after Jefferies' bullish note on Laurus put the segment in focus, gaining most on Wednesday (+4.7%) as pharma led sector gains.",
+   "tech": "Three up days out of four; delivery of 47.9% is among the highest in this list, consistent with investors buying rather than day traders.",
+   "source": "https://www.multibagg.ai/market-pulse/articles/top-gainers-india-today-2026-12-23-2",
+   "rank": 14
+  },
+  {
+   "symbol": "SCI",
+   "name": "Shipping Corporation of India",
+   "sector": "Shipping",
+   "prev_close": 204.47,
+   "close": 217.72,
+   "pct": 6.48,
+   "volume": 128845809,
+   "turnover_cr": 2907.12,
+   "delivery_pct": 7.17,
+   "theme": "PSU momentum spike, half reversed",
+   "basis": "Sector theme",
+   "why": "SCI jumped 12.9% on Tuesday with a group of state-run stocks (SJVN, CMPDI, Bharat Coking Coal) that bucked the sell-off, on roughly 24 times its usual volume, but no company announcement was found. It gave back 6.2% on Wednesday, so the weekly gain is what was left of one momentum day; it had fallen 16.5% the week before.",
+   "tech": "Tuesday's ₹2,364 Cr of turnover came with only 4.7% delivery, a classic momentum spike; weekly delivery of 7.2% confirms the move was driven by traders.",
+   "source": "https://www.kotakneo.com/news/stocks/psu-stocks-buck-market-sell-off-as-sjvn-share-price-jumps-18-percent-shipping-corporation-cmpdi-and-bccl-gain/",
+   "rank": 15
+  },
+  {
+   "symbol": "COHANCE",
+   "name": "Cohance Lifesciences",
+   "sector": "Pharma / CDMO",
+   "prev_close": 565.05,
+   "close": 601.15,
+   "pct": 6.39,
+   "volume": 8863311,
+   "turnover_cr": 524.34,
+   "delivery_pct": 28.31,
+   "theme": "CDMO rally after Laurus upgrade",
+   "basis": "Sector theme",
+   "why": "No Cohance-specific news was found. It rose on Tuesday (+3.6%) and Wednesday (+4.3%) as pharma was the best sector and Jefferies' Laurus upgrade put contract-manufacturing names in focus.",
+   "tech": "A dip on Monday, two strong days, then flat; turnover rose to ₹183–222 Cr on the later days with 28% weekly delivery.",
+   "source": "https://upstox.com/news/market-news/stocks/top-gainers-and-losers-dec-22-asian-paints-sbi-life-shares-fall-over-2-titan-jsw-steel-gain-1/article-205463/",
+   "rank": 16
+  },
+  {
+   "symbol": "ABDL",
+   "name": "Allied Blenders & Distillers",
+   "sector": "Alcoholic beverages",
+   "prev_close": 797.2,
+   "close": 848.1,
+   "pct": 6.38,
+   "volume": 1873582,
+   "turnover_cr": 152.52,
+   "delivery_pct": 37.85,
+   "theme": "Rise without disclosed catalyst",
+   "basis": "No specific trigger found",
+   "why": "No company news explained the rise; its only filing (funding a new Scottish subsidiary) came after the close on 22 Dec. It gained most on Tuesday and Wednesday as consumer stocks were bought, and held up on Thursday even as United Spirits fell on a Maharashtra tax rise.",
+   "tech": "Three up days after a Monday dip, on ₹19–71 Cr a day; delivery of 37.9% suggests investors rather than traders.",
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/raw",
+   "rank": 17
+  },
+  {
+   "symbol": "YESBANK",
+   "name": "Yes Bank",
+   "sector": "Private bank",
+   "prev_close": 18.58,
+   "close": 19.69,
+   "pct": 5.97,
+   "volume": 841100532,
+   "turnover_cr": 1605.4,
+   "delivery_pct": 31.14,
+   "theme": "SMFG may lift stake above 25%",
+   "basis": "Confirmed news",
+   "why": "A Bloomberg report that Japan's Sumitomo Mitsui (SMFG) may raise its roughly 25% stake, with its CEO saying 25% is 'not necessarily the ceiling', drew buyers on Thursday (+6.6%). A larger, deep-pocketed parent would mean more capital and possibly an open offer, though no deal has been announced. Before that the stock had drifted slightly lower.",
+   "tech": "Almost all of the gain came on Thursday, on ₹962 Cr of turnover against ₹150–250 Cr on other days; weekly delivery of 31% is high for such a heavily traded stock.",
+   "source": "https://thefifthskill.com/yes-bank-shares-zoom-10-cross-rs-20-despite-market-gloom-whos-playing-santa-to-shareholders/",
+   "rank": 18
+  },
+  {
+   "symbol": "HOMEFIRST",
+   "name": "Home First Finance",
+   "sector": "Affordable housing finance",
+   "prev_close": 913.6,
+   "close": 963.0,
+   "pct": 5.41,
+   "volume": 2676251,
+   "turnover_cr": 252.51,
+   "delivery_pct": 27.2,
+   "theme": "Housing-finance buying on Thursday",
+   "basis": "No specific trigger found",
+   "why": "No company filing or news was found. The stock rose 6.4% on Thursday alongside LIC Housing Finance and Aptus as the Nifty Housing Finance index gained 2.04%, the best sector on a down day, but no report explained the sector-wide buying.",
+   "tech": "Flat for three days on ₹10–23 Cr, then ₹198 Cr on Thursday as delivery fell to 15% from 65–71%: a one-day burst of trading interest.",
+   "source": "https://trendlyne.com/posts/5994804/market-closes-lower-as-it-and-fmcg-stocks-decline",
+   "rank": 19
+  },
+  {
+   "symbol": "AFFLE",
+   "name": "Affle 3i",
+   "sector": "Adtech",
+   "prev_close": 1444.9,
+   "close": 1519.3,
+   "pct": 5.15,
+   "volume": 4005743,
+   "turnover_cr": 621.76,
+   "delivery_pct": 13.02,
+   "theme": "Rival bidder for Perion withdraws",
+   "basis": "Confirmed news",
+   "why": "On 20 Dec Perion Network said the rival bidder that emerged during the go-shop period had withdrawn, leaving Affle's $420 million merger offer as the only one; Perion shareholders vote on 31 Dec. Removing the risk of a bidding war lifted the stock 9.4% on Monday, and it drifted slightly lower for the rest of the week.",
+   "tech": "Monday's jump came on ₹544 Cr of turnover with under 10% delivery; turnover then shrank to ₹8–56 Cr, so the move was one re-pricing followed by mild profit-taking.",
+   "source": "https://businessupturn.com/finance/stock-market/affle-shares-rise-over-7-percent-as-rival-bidder-for-perion-network-withdraws/",
+   "rank": 20
+  }
+ ],
+ "selling": [
+  {
+   "symbol": "CGCL",
+   "name": "Capri Global Capital",
+   "sector": "NBFC – MSME, housing & gold loans",
+   "prev_close": 257.74,
+   "close": 216.1,
+   "pct": -16.16,
+   "volume": 192029366,
+   "turnover_cr": 4209.45,
+   "delivery_pct": 13.68,
+   "theme": "QIP at ₹220 plus gold-loan remarks",
+   "basis": "Confirmed news",
+   "why": "Two blows: on Monday Capri completed a ₹3,500 Cr share sale to institutions at ₹220, about 15% below the prior close, adding roughly 16% more shares; on Tuesday the Finance Minister's comments that NBFC gold-loan bad loans are higher and that lenders should go slow on auctioning pledged gold sent it down 16.5%. A 13.4% bounce on Wednesday did not hold, and it ended the week at ₹216.10, below the QIP price.",
+   "tech": "A whipsaw (−7.5%, −16.5%, +13.4%, −4.3%) on ₹4,209 Cr of turnover; delivery fell to 6% on Thursday, so late trading was mostly short-term positioning around the ₹220 issue price.",
+   "source": "https://ianslive.in/capri-global-capital-iifl-finance-other-gold-loan-stocks-tumble-up-to-11-pc-after-fm-sitharamans-remarks--20261222131845",
+   "rank": 1
+  },
+  {
+   "symbol": "VOGL",
+   "name": "Vedanta Oil and Gas",
+   "sector": "Oil & gas exploration",
+   "prev_close": 26.68,
+   "close": 23.52,
+   "pct": -11.84,
+   "volume": 140466636,
+   "turnover_cr": 342.95,
+   "delivery_pct": 39.55,
+   "theme": "Slide after Delhi HC arbitration ruling",
+   "basis": "Confirmed news",
+   "why": "The stock extended a slide that began when the Delhi High Court (10–11 Dec) set aside part of a Rajasthan-block arbitration award, so it cannot recover certain exploration costs in a dispute of about $1.66 billion. It hit a 52-week low on Monday (−7.7%); there was no fresh trigger this week.",
+   "tech": "Falls on three of four days; delivery of 39.6% shows holders exiting rather than just traders shorting.",
+   "source": "https://upstox.com/news/market-news/stocks/vedanta-oil-and-gas-shares-tank-8-to-52-week-low-stock-tumbles-15-in-a-month/article-205388/",
+   "rank": 2
+  },
+  {
+   "symbol": "HEGAM",
+   "name": "HEG Advanced Materials",
+   "sector": "Graphite electrodes & battery materials",
+   "prev_close": 362.1,
+   "close": 323.25,
+   "pct": -10.73,
+   "volume": 9688559,
+   "turnover_cr": 327.46,
+   "delivery_pct": 36.47,
+   "theme": "Four-day slide with Graphite India",
+   "basis": "No specific trigger found",
+   "why": "No company news was found. It fell on all four days, as did peer Graphite India (−9.8% for the week), while the metal index fell about 2%; no source gave a reason for the graphite-electrode selling.",
+   "tech": "Steady selling (−4.5%, −3.1%, −1.5%, −2.1%) on ₹59–100 Cr a day, with 36.5% delivery: holders trimming, not one panic day.",
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/raw",
+   "rank": 3
+  },
+  {
+   "symbol": "CARTRADE",
+   "name": "CarTrade Tech",
+   "sector": "Online auto marketplace",
+   "prev_close": 2600.3,
+   "close": 2338.3,
+   "pct": -10.08,
+   "volume": 837005,
+   "turnover_cr": 205.98,
+   "delivery_pct": 50.82,
+   "theme": "Steady selling, no news",
+   "basis": "No specific trigger found",
+   "why": "No company news was found. The stock fell on three of four days amid broad selling in mid-cap internet stocks.",
+   "tech": "Modest daily turnover (₹41–61 Cr) but delivery of 50.8%, among the highest here, so the selling came from holders exiting positions.",
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/raw",
+   "rank": 4
+  },
+  {
+   "symbol": "GRAPHITE",
+   "name": "Graphite India",
+   "sector": "Graphite electrodes",
+   "prev_close": 868.35,
+   "close": 783.55,
+   "pct": -9.77,
+   "volume": 2204686,
+   "turnover_cr": 180.43,
+   "delivery_pct": 43.05,
+   "theme": "Graphite-electrode selling, no news",
+   "basis": "No specific trigger found",
+   "why": "No company news was found. It fell 5.3% on Monday together with peer HEG, and kept slipping for the rest of the week; the metal index fell 1.6% that day on a firm dollar, but no source gave a reason for the electrode makers' fall.",
+   "tech": "Biggest fall on Monday, then smaller declines on shrinking turnover (₹99 Cr down to ₹18 Cr); delivery of 43% points to holders selling.",
+   "source": "https://univest.in/blogs/why-graphite-india-share-price-fall-today-2026",
+   "rank": 5
+  },
+  {
+   "symbol": "BLUESTARCO",
+   "name": "Blue Star",
+   "sector": "Consumer durables (ACs)",
+   "prev_close": 1780.2,
+   "close": 1615.0,
+   "pct": -9.28,
+   "volume": 1508974,
+   "turnover_cr": 251.69,
+   "delivery_pct": 31.87,
+   "theme": "Copper spike and weak rupee",
+   "basis": "Confirmed news",
+   "why": "Copper jumped about 1.9% on Monday after Anglo American suspended its Los Bronces mine in Chile, raising costs for compressors, coils and wiring; AC makers plan price rises of up to 6% from January, but investors expect margins to be squeezed first. The rupee near 93 per dollar adds to imported-component costs, and the stock fell again on Wednesday.",
+   "tech": "Two sharp down days (Mon −5.1%, Wed −3.6%) on ₹43–85 Cr; 31.9% delivery suggests investors cutting exposure to a margin squeeze.",
+   "source": "https://www.outlookmoney.com/invest/lg-electronics-voltas-blue-star-shares-plunged-over-8-per-cent-why-ac-stocks-fell-today-on-december-21",
+   "rank": 6
+  },
+  {
+   "symbol": "IIFL",
+   "name": "IIFL Finance",
+   "sector": "NBFC / gold loans",
+   "prev_close": 523.15,
+   "close": 474.95,
+   "pct": -9.21,
+   "volume": 70531800,
+   "turnover_cr": 3236.31,
+   "delivery_pct": 26.83,
+   "theme": "₹9,292 Cr tax notice, gold-loan remarks",
+   "basis": "Confirmed news",
+   "why": "The Income Tax Department sent IIFL a show-cause and penalty notice covering about ₹9,292 Cr of cash gold-loan repayments from 2018–2025, alleging they were split to stay under the ₹2 lakh cash limit; the stock fell 12.4% on Monday (IIFL denies the allegation). The Finance Minister's gold-loan remarks hit it again on Tuesday, and Wednesday's 5.7% sector rebound recovered only part of the loss.",
+   "tech": "Two heavy days of ₹1,191–1,198 Cr of turnover, then a smaller bounce; 26.8% delivery shows real selling by holders, not just traders.",
+   "source": "https://www.angelone.in/news/stocks/iifl-finance-share-price-falls-over-12-percent-on-rupees-9-292-crore-tax-penalty-notice",
+   "rank": 7
+  },
+  {
+   "symbol": "WAAREEENER",
+   "name": "Waaree Energies",
+   "sector": "Solar manufacturing",
+   "prev_close": 2119.0,
+   "close": 1924.0,
+   "pct": -9.2,
+   "volume": 13138130,
+   "turnover_cr": 2585.12,
+   "delivery_pct": 25.1,
+   "theme": "Rooftop-solar portal pause, price fears",
+   "basis": "Confirmed news",
+   "why": "The PM Surya Ghar rooftop-solar portal stopped taking new applications on 18 Dec after reaching its one-crore-household target, and JM Financial warned that module prices could fall to ₹15–16 per watt as domestic cell capacity outgrows demand. Lower demand and prices mean lower margins, so the stock fell for a second week, mostly on Monday and Tuesday.",
+   "tech": "−5.6% and −3.8% on ₹828–854 Cr a day, then flat; F&O data on 21 Dec showed short build-up (price down, open interest up 13%), i.e. fresh bearish bets.",
+   "source": "https://upstox.com/news/market-news/stocks/waaree-energies-vikram-solar-premier-energies-emmvee-photovoltaic-fall-up-to-9-what-s-behind-the-sell-off/article-205384/",
+   "rank": 8
+  },
+  {
+   "symbol": "TEGA",
+   "name": "Tega Industries",
+   "sector": "Mining consumables",
+   "prev_close": 1506.8,
+   "close": 1372.1,
+   "pct": -8.94,
+   "volume": 713485,
+   "turnover_cr": 99.92,
+   "delivery_pct": 53.09,
+   "theme": "Fresh 52-week lows, no news",
+   "basis": "No specific trigger found",
+   "why": "No company-specific news was found. The stock slipped to fresh 52-week lows on Monday (−5.4%) and stayed below its 50-day and 200-day averages for the rest of the week.",
+   "tech": "Small daily turnover (₹14–39 Cr) but delivery of 53%, so long-term holders were selling.",
+   "source": "https://univest.in/blogs/why-tega-industries-ltd-share-price-52-week-low-today-2026",
+   "rank": 9
+  },
+  {
+   "symbol": "SRF",
+   "name": "SRF",
+   "sector": "Chemicals",
+   "prev_close": 2666.5,
+   "close": 2430.9,
+   "pct": -8.84,
+   "volume": 2030391,
+   "turnover_cr": 509.45,
+   "delivery_pct": 37.06,
+   "theme": "Chemicals sold as crude nears $90",
+   "basis": "Sector theme",
+   "why": "No company news was found. It fell with the chemicals sector (Nifty Chemicals −1.8% on Tuesday) on worries that crude near $90 will raise input costs, closing below its 200-day average, and kept slipping through Thursday.",
+   "tech": "Down on all four days, with the heaviest selling on Tuesday and Wednesday (₹169–218 Cr); 37% delivery shows investors trimming.",
+   "source": "https://multibagg.ai/market-pulse/articles/top-losers-india-today-2026-12-22",
+   "rank": 10
+  },
+  {
+   "symbol": "CUPID",
+   "name": "Cupid",
+   "sector": "Personal care",
+   "prev_close": 442.85,
+   "close": 405.35,
+   "pct": -8.47,
+   "volume": 51749276,
+   "turnover_cr": 2124.38,
+   "delivery_pct": 35.63,
+   "theme": "Profit-taking after a 500% rally",
+   "basis": "No specific trigger found",
+   "why": "No company news was found. Reports point to profit-taking after a rise of more than 500% in a year and a very high valuation (about 320 times earnings), ahead of the stock's entry into the F&O segment on 30 Dec.",
+   "tech": "Most of the fall came on Tuesday (−6.7%) on ₹994 Cr of turnover; 35.6% weekly delivery shows holders cashing in rather than pure trading.",
+   "source": "https://www.goodreturns.in/news/multibagger-cupid-shares-fall-7-why-is-the-condom-makers-stock-declining-after-a-500-rally-1555803.html",
+   "rank": 11
+  },
+  {
+   "symbol": "WELSPUNLIV",
+   "name": "Welspun Living",
+   "sector": "Textiles",
+   "prev_close": 290.9,
+   "close": 266.9,
+   "pct": -8.25,
+   "volume": 14047671,
+   "turnover_cr": 376.99,
+   "delivery_pct": 36.78,
+   "theme": "Cyber incident disclosure",
+   "basis": "Confirmed news",
+   "why": "After an unexplained 5.4% fall on Monday, Welspun Living disclosed on Tuesday a cyber incident at the group's shared-services company, where mainly employee data may have been accessed; it said operations were not affected, but the stock fell another 5.1%. It recovered 4.4% on Wednesday and slipped again on Thursday.",
+   "tech": "Two down days (−5.3%, −5.1%), a bounce, then a dip; turnover peaked at ₹165 Cr on the disclosure day, with 36.8% weekly delivery.",
+   "source": "https://www.businesstoday.in/markets/stocks/story/welspun-living-welspun-corp-shares-fall-up-to-5-after-cybersecurity-incident-575029-2026-12-22",
+   "rank": 12
+  },
+  {
+   "symbol": "LEMONTREE",
+   "name": "Lemon Tree Hotels",
+   "sector": "Hotels",
+   "prev_close": 122.78,
+   "close": 112.8,
+   "pct": -8.13,
+   "volume": 7915887,
+   "turnover_cr": 91.12,
+   "delivery_pct": 54.93,
+   "theme": "Hotel selling, no company news",
+   "basis": "No specific trigger found",
+   "why": "No report on the fall was found. A Jefferies note on 21 Dec said Indian hotel revenue per room fell 2.5% year on year in November, but no source tied the stock's 5.2% drop that day to it.",
+   "tech": "Biggest fall on Monday, then smaller moves on ₹16–30 Cr a day; delivery of 54.9% is the highest in this list, so holders were exiting.",
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/raw",
+   "rank": 13
+  },
+  {
+   "symbol": "SUZLON",
+   "name": "Suzlon Energy",
+   "sector": "Wind turbines",
+   "prev_close": 33.46,
+   "close": 31.0,
+   "pct": -7.35,
+   "volume": 294419356,
+   "turnover_cr": 929.75,
+   "delivery_pct": 37.76,
+   "theme": "52-week lows, margin worries",
+   "basis": "Confirmed news",
+   "why": "The stock hit a 52-week low on Monday (−4.4%) and fell for a third session on Tuesday. Business Today attributed the six-month slide (−46%) to sector consolidation and weaker Q2 FY27 margins, after JM Financial downgraded it to Add and cut its target to ₹40 and Nuvama cut its target to ₹41; it is heading for its worst calendar year since 2019.",
+   "tech": "Two heavy down days (₹285–314 Cr each), a small bounce, then a dip; 37.8% delivery shows holders giving up rather than just traders.",
+   "source": "https://www.businesstoday.in/markets/stocks/story/suzlon-shares-hit-52-week-low-crash-46-in-six-months-whats-weighing-on-this-renewable-energy-stock-574787-2026-12-21",
+   "rank": 14
+  },
+  {
+   "symbol": "ASTRAL",
+   "name": "Astral",
+   "sector": "Pipes & adhesives",
+   "prev_close": 1221.3,
+   "close": 1132.0,
+   "pct": -7.31,
+   "volume": 2447625,
+   "turnover_cr": 283.95,
+   "delivery_pct": 35.41,
+   "theme": "Consecutive 52-week lows",
+   "basis": "No specific trigger found",
+   "why": "No company news was found. The stock broke below its one-year low on 21 Dec and made another 52-week low on 22 Dec, and fell 3.1% on Thursday; it trades at about 57 times earnings, so investors have little cushion when growth disappoints.",
+   "tech": "Down on all four days; turnover rose to ₹130 Cr on Thursday's fall while delivery dropped to 25%, after 38–50% earlier in the week.",
+   "source": "https://univest.in/blogs/why-astral-ltd-share-52-week-consecutive-low-2026",
+   "rank": 15
+  },
+  {
+   "symbol": "TECHM",
+   "name": "Tech Mahindra",
+   "sector": "IT services",
+   "prev_close": 960.8,
+   "close": 890.7,
+   "pct": -7.3,
+   "volume": 14244515,
+   "turnover_cr": 1319.33,
+   "delivery_pct": 42.92,
+   "theme": "US chip curbs and Fed-hike fears",
+   "basis": "Sector theme",
+   "why": "IT was sold for a second week: on Wednesday the US House's chip-export bill hit global tech and ICICI Securities turned cautious on IT before December-quarter results, and on Thursday hot US core inflation (3.4%) revived Fed-hike bets. Tech Mahindra was the worst Nifty 50 stock on Wednesday and the worst Sensex stock on Thursday.",
+   "tech": "Small dips early in the week, then −2.8% and −3.6% on rising turnover (₹348–392 Cr); 42.9% delivery shows institutions cutting IT exposure.",
+   "source": "https://www.tradingview.com/news/moneycontrol:03c4ca02f094b:0-nifty-it-falls-1-5-for-second-straight-session-tech-mahindra-hcl-tech-wipro-lead-losses-why-icici-securities-is-cautious-on-the-sector/",
+   "rank": 16
+  },
+  {
+   "symbol": "FINCABLES",
+   "name": "Finolex Cables",
+   "sector": "Cables & wires",
+   "prev_close": 1079.0,
+   "close": 1000.7,
+   "pct": -7.26,
+   "volume": 1686298,
+   "turnover_cr": 172.7,
+   "delivery_pct": 52.39,
+   "theme": "Steady selling, no company news",
+   "basis": "No specific trigger found",
+   "why": "No company news was found this week. Cable makers have been under pressure since copper's November fall raised the risk of inventory losses, but no report tied this week's decline to it.",
+   "tech": "Down on all four days on modest turnover (₹26–64 Cr) with 52.4% delivery: holders selling steadily.",
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/raw",
+   "rank": 17
+  },
+  {
+   "symbol": "BBOX",
+   "name": "Black Box",
+   "sector": "IT – digital infrastructure",
+   "prev_close": 1101.55,
+   "close": 1021.9,
+   "pct": -7.23,
+   "volume": 5059789,
+   "turnover_cr": 556.26,
+   "delivery_pct": 21.82,
+   "theme": "IT sell-off, management change",
+   "basis": "Sector theme",
+   "why": "It fell with the IT sector on Wednesday and Thursday as the US chip-export bill and hot US inflation hit tech stocks. The company had also disclosed a change in senior management on 22 Dec, though no report tied the fall to it.",
+   "tech": "Up on Monday, then −3.3% and −5.7%; delivery of 21.8% is low, so trading-driven selling did much of the damage.",
+   "source": "https://businessupturn.com/finance/stock-market/it-sector-stocks-today-december-24-black-box-falls-3-16-coforge-drops-1-72-tech-mahindra-and-wipro-decline-over-1/",
+   "rank": 18
+  },
+  {
+   "symbol": "PARADEEP",
+   "name": "Paradeep Phosphates",
+   "sector": "Fertilisers",
+   "prev_close": 156.22,
+   "close": 144.92,
+   "pct": -7.23,
+   "volume": 8667533,
+   "turnover_cr": 128.25,
+   "delivery_pct": 35.27,
+   "theme": "Monday drop, no news",
+   "basis": "No specific trigger found",
+   "why": "No company or fertiliser-sector news explaining the fall was found. Most of it came on Monday (−4.9%), followed by smaller declines.",
+   "tech": "Turnover shrank from ₹50 Cr on Monday to ₹18 Cr on Thursday; 35.3% delivery shows some holders exiting.",
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/raw",
+   "rank": 19
+  }
+ ],
+ "indices": [
+  {
+   "index": "Nifty 50",
+   "close": 25280.4,
+   "chg": -448.15,
+   "pct": -1.74,
+   "why": "Fell on three of four sessions: state banks and an FII block-deal exit hit Monday, crude and US yields Tuesday, a Wednesday bounce on lower oil, then hot US inflation sent it to the week's low on Thursday.",
+   "source": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
+  },
+  {
+   "index": "Sensex",
+   "close": 82179.2,
+   "chg": -1475.2,
+   "pct": -1.76,
+   "why": "Lost 1,475 points, with IT, FMCG and telecom heavyweights (Tech Mahindra, Infosys, HUL, ITC, Bharti Airtel) leading Thursday's 786-point drop.",
+   "source": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+  },
+  {
+   "index": "Nifty Bank",
+   "close": 62977.1,
+   "chg": -932.5,
+   "pct": -1.46,
+   "why": "Lost 1,003 points on Monday as state banks slumped on a likely delay to higher foreign-ownership limits, then held roughly flat for the rest of the week.",
+   "source": "https://insights.dsij.in/dsijarticledetail/indian-markets-end-in-red-bank-nifty-cracks-over-1000-points-psu-bank-index-posts-sharpest-fall-in-nearly-9-months-61109"
+  },
+  {
+   "index": "Nifty IT",
+   "close": 31582.5,
+   "chg": -1110.3,
+   "pct": -3.4,
+   "why": "Fell on two of four days but heavily: −1.28% on Wednesday on the US chip-export bill and −2.38% on Thursday on Fed-hike fears, its second losing week in a row (change compounded from the four daily reports).",
+   "source": "https://www.outlookmoney.com/invest/nifty-it-falls-over-2-per-cent-coforge-tech-mahindra-persistent-leads-selloff-despite-global-tech-rally"
+  },
+  {
+   "index": "Nifty 500",
+   "close": 23664.05,
+   "chg": -458.05,
+   "pct": -1.9,
+   "why": "Fell more than the Nifty 50 as selling spread across mid-sized stocks; 397 of its stocks fell over the week and 99 rose.",
+   "source": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
+  },
+  {
+   "index": "Nifty Midcap 100",
+   "close": 60868.7,
+   "chg": -1591.0,
+   "pct": -2.55,
+   "why": "The weakest main index: lenders, chemical makers and IT midcaps (Coforge) fell, and Wednesday's bounce was small.",
+   "source": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
+  },
+  {
+   "index": "Nifty Smallcap 100",
+   "close": 19742.8,
+   "chg": -261.4,
+   "pct": -1.31,
+   "why": "Fell less than midcaps thanks to a 1.22% rebound on Wednesday led by e-bus, gold-loan and PSU power names.",
+   "source": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-higher-realty-stocks-gain-102-it-falls-128-61156"
+  },
+  {
+   "index": "India VIX",
+   "close": 12.66,
+   "chg": -0.74,
+   "pct": -5.52,
+   "why": "Expected volatility fell even as stocks dropped, a sign of orderly selling into the Christmas break rather than panic.",
+   "source": "https://www.niftyindices.com/reports/daily-reports"
+  }
+ ],
+ "sectors": [
+  {
+   "sector": "Pharma",
+   "pct": -0.68,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "Energy",
+   "pct": -1.39,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "Bank",
+   "pct": -1.46,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "Realty",
+   "pct": -1.5,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "Financial Services",
+   "pct": -1.51,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "Auto",
+   "pct": -1.67,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "Metal",
+   "pct": -1.95,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "Consumer Durables",
+   "pct": -2.31,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "FMCG",
+   "pct": -3.11,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "IT",
+   "pct": -3.4,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  },
+  {
+   "sector": "PSU Bank",
+   "pct": -3.62,
+   "source": "https://github.com/anuragd27-cmyk/market-pulse/tree/main/data/archive/daily"
+  }
+ ],
+ "drivers": [
+  {
+   "id": "fii-exit",
+   "kind": "Flows",
+   "title": "FIIs sell ₹13,805 Cr; DIIs absorb almost all of it",
+   "what": "Foreign investors sold on three of four days, led by ₹9,430 Cr on Monday when GQG exited Adani Enterprises through block deals worth about ₹11,000 Cr; DIIs bought ₹13,358 Cr. New share supply piled up at the same time: four IPOs opened on 22 Dec, Cholamandalam launched a ₹3,000 Cr QIP and Capri Global sold ₹3,500 Cr of shares.",
+   "winners": "Few; domestic funds cushioned large caps",
+   "losers": "Adani Enterprises, Capri Global, broad midcaps",
+   "why": "When foreign selling meets fresh share supply, buyers can be choosy, so prices fall until domestic funds step in. DII buying matched FII selling almost rupee for rupee, which kept the Nifty's fall to 1.7% while the Midcap 100 dropped 2.6%.",
+   "source": "https://insights.dsij.in/dsijarticledetail/closing-bell-nifty-and-sensex-end-lower-media-stocks-fall-240-373-stocks-hit-52-week-lows"
+  },
+  {
+   "id": "us-rates-it",
+   "kind": "Global rates / sector",
+   "title": "US yields above 5% and hot inflation sink IT 3.4%",
+   "what": "The US 10-year yield stayed above 5%, the US House passed a chip-export bill (hitting Asian tech on Tuesday–Wednesday), and on Thursday November core PCE inflation came in at 3.4%, leaving futures pricing a possible Fed hike in January. Nifty IT fell 1.28% and 2.38% on the last two days.",
+   "winners": "None in IT",
+   "losers": "Tech Mahindra (−7.3%), Black Box (−7.2%), Infosys, Coforge",
+   "why": "Indian IT earns most of its revenue from US clients. Higher US rates squeeze those clients' tech budgets and raise the discount rate on future profits, so investors pay less for the same earnings.",
+   "source": "https://hdfcsky.com/news/market-close-report-today-december-24-2026-nifty-sensex-plunge-as-oil-fed-scare-stocks"
+  },
+  {
+   "id": "psu-bank-fdi",
+   "kind": "Policy",
+   "title": "State banks slump as the foreign-ownership bill heads to a committee",
+   "what": "Reports that the Banking Corporate Governance Reforms Bill will go to a parliamentary standing committee, likely delaying the plan to raise the foreign-ownership cap in state banks from 20% to 49%, sent Nifty PSU Bank down 4.3% on Monday, its sharpest fall in about nine months. It ended the week −3.6%, reversing the previous Friday's rally.",
+   "winners": "—",
+   "losers": "SBI, Bank of Baroda and other state banks",
+   "why": "Traders had bought state banks expecting foreign funds to be allowed to own much more of them. A delay pushes that extra demand further away, so the premium built into prices came out quickly.",
+   "source": "https://thereader.ai/news/market/psu-bank-stocks-crash-up-to-65-amid-concerns-over-delay-in-fii-limit-hike-sbi-among-top-nifty-losers-6b28f2d88cced4d0e6bd7e51"
+  },
+  {
+   "id": "gold-loans",
+   "kind": "Policy / regulation",
+   "title": "Tax notice and Finance Minister's remarks hit gold-loan lenders",
+   "what": "IIFL Finance received a tax penalty notice covering ₹9,292 Cr of cash gold-loan repayments (Monday), and on 21 Dec the Finance Minister told the Lok Sabha that NBFC gold-loan bad loans are higher, that RBI is watching their books and that lenders should give borrowers time before auctioning gold (Tuesday's sell-off). The group bounced on Wednesday but ended the week lower.",
+   "winners": "—",
+   "losers": "Capri Global (−16.2%), IIFL Finance (−9.2%), Manappuram, City Union Bank",
+   "why": "Auctions of pledged gold are how these lenders recover bad loans quickly. Slower auctions and closer RBI scrutiny mean more money tied up in defaults and possibly higher provisions, so investors cut the value of their gold-loan books.",
+   "source": "https://ianslive.in/capri-global-capital-iifl-finance-other-gold-loan-stocks-tumble-up-to-11-pc-after-fm-sitharamans-remarks--20261222131845"
+  },
+  {
+   "id": "oil-iran",
+   "kind": "Geopolitics / commodities",
+   "title": "Brent swings around $90 on Iran and Hormuz attacks",
+   "what": "Brent traded near $90 all week, spiked above $93 on Wednesday after attacks on Saudi energy sites and tankers in the Strait of Hormuz, then fell 3.5% when President Trump ruled out immediate military action against Iran. The rupee weakened to about 93 per dollar.",
+   "winners": "Wednesday's rate-sensitive bounce (realty, autos, banks)",
+   "losers": "Chemicals (SRF), AC makers (Blue Star), oil importers",
+   "why": "India imports most of its oil, so dearer crude widens the trade deficit, weakens the rupee and lifts input costs for chemicals and consumer durables; each swing in Brent moved Indian stocks day to day.",
+   "source": "https://hdfcsky.com/news/market-close-report-today-december-23-2026-sensex-nifty-snap-two-day-losing-streak-as-crude-oil-reverses-gains"
+  },
+  {
+   "id": "deals-policy-winners",
+   "kind": "Corporate events",
+   "title": "Deals and policy headlines made the week's winners",
+   "what": "The biggest gainers each had their own story: Belrise's Aercal acquisition, SJVN's Nepal hydro project, Jubilant Ingrevia's ₹7,000 Cr supply contract, Delhi's plan for 6,130 more e-buses (JBM Auto), Jefferies' Laurus upgrade (lifting CDMO peers) and China's possible rare-earth curbs (GMDC). Coming up: the Nifty weekly expiry on 29 Dec, Cupid's F&O entry on 30 Dec and Perion's shareholder vote on Affle's offer on 31 Dec.",
+   "winners": "Belrise, SJVN, Jubilant Ingrevia, JBM Auto, Laurus Labs, GMDC",
+   "losers": "SJVN gave back 8% after clarifying its role in Tamil Nadu",
+   "why": "In a falling market, money concentrates in stocks with a fresh, specific reason for higher future earnings. Where the headline was later qualified (SJVN) or delivery was low (GMDC, SCI), part of the gain faded quickly.",
+   "source": "https://upstox.com/news/market-news/stocks/jubilant-ingrevia-shares-jump-19-15-year-personal-care-deal-to-generate-over-7-000-crore-in-revenue/article-205586/"
+  }
+ ],
+ "flows": [
+  {
+   "date": "2026-12-21",
+   "fii_net": -9429.67,
+   "dii_net": 7654.64,
+   "source": "https://mcapital.in/fii-dii"
+  },
+  {
+   "date": "2026-12-22",
+   "fii_net": -2534.31,
+   "dii_net": 3331.44,
+   "source": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+  },
+  {
+   "date": "2026-12-23",
+   "fii_net": 14.33,
+   "dii_net": 160.5,
+   "source": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+  },
+  {
+   "date": "2026-12-24",
+   "fii_net": -1855.15,
+   "dii_net": 2211.2,
+   "source": "https://tapetide.com/insight/reports/fii-dii-flows/2026-12"
+  }
+ ],
+ "fno": [
+  {
+   "metric": "Nifty PCR (8 Dec expiry)",
+   "value": 0.56,
+   "note": "(as of Thursday, 24 December 2026) Expiry 22 Dec 2026 (now expired; next weekly expiry 29 Dec). (previous session) 21 Dec close: about 56 puts open for every 100 calls, a cautious tilt. Today's reading was not available.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Nifty max call OI strike",
+   "value": 26000,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: about 1.99 crore call OI, about 720 points above today's close of 25,280; the ceiling option sellers were defending.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Nifty max put OI strike",
+   "value": 25500,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: about 1.01 crore put OI. Nifty closed today about 220 points below this level, at 25,280, so this floor has given way.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Bank Nifty PCR",
+   "value": 0.75,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close, 29 Dec expiry: more calls than puts open, a cautious tilt.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Bank Nifty max call OI strike",
+   "value": 66000,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close, 29 Dec expiry: about 3,020 points above today's close of 62,977.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Bank Nifty max put OI strike",
+   "value": 63000,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close, 29 Dec expiry: today's close of 62,977 is just below this level.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Long build-up stocks",
+   "value": 12,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: price ↑ + OI ↑, fresh bullish bets (e.g. HAL, Crompton, Lodha), out of 218 stocks.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Short covering stocks",
+   "value": 16,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: price ↑ + OI ↓, bears exiting (e.g. Infosys, Shriram Finance).",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Short build-up stocks",
+   "value": 78,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: price ↓ + OI ↑, fresh bearish bets (e.g. Adani Enterprises, Waaree, City Union Bank).",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Long unwinding stocks",
+   "value": 47,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: price ↓ + OI ↓, bulls exiting (e.g. SBI, Bank of Baroda, Dr Reddy's).",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Stocks in F&O ban",
+   "value": "SAIL, BANDHANBNK, AMBUJACEM, KAYNES, MANAPPURAM",
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: open interest above 95% of the market-wide limit, so only trades that reduce positions are allowed.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "metric": "Near the ban",
+   "value": "LICHSGFIN 91.9%, APLAPOLLO 90.6%, IDEA 85.9%, PATANJALI 85.8%, CROMPTON 83.2%",
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: share of the market-wide position limit used; a ban starts above 95%.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  }
+ ],
+ "participants": [
+  {
+   "participant": "FII",
+   "net": -100089,
+   "day_change": -5144,
+   "long_share": 24.0,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: added shorts in index futures; about one long for every three shorts.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "participant": "DII",
+   "net": 13169,
+   "day_change": -3829,
+   "long_share": 59.0,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: net long, mostly hedges against share holdings, trimmed.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "participant": "Pro",
+   "net": -25158,
+   "day_change": -4467,
+   "long_share": 34.0,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: proprietary traders added to net shorts.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "participant": "Client",
+   "net": 112078,
+   "day_change": 13440,
+   "long_share": 72.0,
+   "note": "(as of Thursday, 24 December 2026) (previous session) 21 Dec close: retail and other clients took the other side, about 72% long.",
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  }
+ ],
+ "buildup": [
+  {
+   "symbol": "HAL",
+   "category": "Long build-up",
+   "price_pct": 3.8,
+   "oi_pct": 5.0,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "CROMPTON",
+   "category": "Long build-up",
+   "price_pct": 4.09,
+   "oi_pct": 0.18,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "360ONE",
+   "category": "Long build-up",
+   "price_pct": 0.64,
+   "oi_pct": 10.9,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "LODHA",
+   "category": "Long build-up",
+   "price_pct": 1.72,
+   "oi_pct": 6.7,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "SHRIRAMFIN",
+   "category": "Short covering",
+   "price_pct": 0.76,
+   "oi_pct": -2.49,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "INFY",
+   "category": "Short covering",
+   "price_pct": 0.78,
+   "oi_pct": -1.35,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "GLENMARK",
+   "category": "Short covering",
+   "price_pct": 0.7,
+   "oi_pct": -3.51,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "ADANIENT",
+   "category": "Short build-up",
+   "price_pct": -5.35,
+   "oi_pct": 53.0,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "WAAREEENER",
+   "category": "Short build-up",
+   "price_pct": -5.67,
+   "oi_pct": 13.02,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "CUB",
+   "category": "Short build-up",
+   "price_pct": -7.32,
+   "oi_pct": 14.5,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "INDIGO",
+   "category": "Short build-up",
+   "price_pct": -0.85,
+   "oi_pct": 8.7,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "PNB",
+   "category": "Short build-up",
+   "price_pct": -5.17,
+   "oi_pct": 3.53,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "DRREDDY",
+   "category": "Long unwinding",
+   "price_pct": -4.55,
+   "oi_pct": -5.24,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "SBIN",
+   "category": "Long unwinding",
+   "price_pct": -2.74,
+   "oi_pct": -1.41,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "BANKBARODA",
+   "category": "Long unwinding",
+   "price_pct": -4.37,
+   "oi_pct": -1.51,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  },
+  {
+   "symbol": "BSE",
+   "category": "Long unwinding",
+   "price_pct": -1.06,
+   "oi_pct": -2.94,
+   "source": "https://www.oquilia.com/markets-lab/market-xray"
+  }
+ ],
+ "global_cues": [
+  {
+   "asset": "Dow Jones",
+   "value": "50,539.15 (Thu 24 Dec close)",
+   "pct": 1.95,
+   "impact": "Positive",
+   "note": "Up from 49,574.63 on 18 Dec, rising on four straight sessions into Christmas; the US market was shut on 25 Dec. Global risk appetite was firm, but it did not lift Indian shares this week.",
+   "source": "https://www.borsatek.com/en/dow-jones-noel-arifesi-kapanisi/"
+  },
+  {
+   "asset": "Nasdaq Composite",
+   "value": "25,187.15 (Thu 24 Dec close)",
+   "pct": 1.2,
+   "impact": "Mixed",
+   "note": "Up from 24,888.18 on 18 Dec despite a 1.1% fall on Tuesday after the House passed the chip-export bill; chips rebounded on hopes of a veto. Indian IT still fell on US rate fears.",
+   "source": "https://www.borsatek.com/en/dow-jones-noel-arifesi-kapanisi/"
+  },
+  {
+   "asset": "US 10Y yield",
+   "value": "≈5.03% (Wed 23 Dec)",
+   "pct": null,
+   "impact": "Negative",
+   "note": "Up from about 4.97–4.98% at the end of the previous week and held above 5% after core PCE inflation rose to 3.4%; a Friday close was not available. High US yields draw money away from emerging-market shares.",
+   "source": "https://www.newsquawk.com/headlines/us-market-wrap----stocks-gain-on-tech-rebound-despite-hot-leaning-pce"
+  },
+  {
+   "asset": "Dollar Index",
+   "value": "106.28 (24 Dec)",
+   "pct": null,
+   "impact": "Neutral",
+   "note": "Roughly unchanged for the week near 106 (sources put the 18 Dec level at 106.1–106.4, so no precise weekly change is given).",
+   "source": "https://www.freepressjournal.in/business/rupee-sinks-21-paise-to-93-dollar-strength-casts-a-shadow-over-christmas-celebrations"
+  },
+  {
+   "asset": "Brent crude",
+   "value": "$90.13 (24 Dec)",
+   "pct": null,
+   "impact": "Negative",
+   "note": "Ended near where it started, around $90, after spiking above $93 on 23 Dec on Hormuz attacks and falling 3.5% when Trump ruled out immediate action on Iran; sources differ on the 18 Dec close ($89.1–90.0), so no precise weekly change is given.",
+   "source": "https://hdfcsky.com/news/brent-crude-oil-price-today-december-24-2026-brent-crude-falls-0-5percent-to-90-2-as-concerns-over-iran-conflict-ease"
+  },
+  {
+   "asset": "Gold (spot)",
+   "value": "≈$3,611/oz (24 Dec morning)",
+   "pct": null,
+   "impact": "Neutral",
+   "note": "Slightly lower than about $3,650 at the end of the previous week as US yields stayed above 5%; a weekly closing price was not found.",
+   "source": "https://insights.dsij.in/dsijarticledetail/closing-bell-sensex-falls-over-800-points-nifty-50-ends-below-25300-it-and-fmcg-stocks-lead-losses-61198"
+  },
+  {
+   "asset": "USD/INR",
+   "value": "93.00 (24 Dec, provisional)",
+   "pct": 0.7,
+   "impact": "Negative",
+   "note": "The rupee weakened from 92.35 on 18 Dec to 93 per dollar on FII selling and dear oil, raising import costs.",
+   "source": "https://www.freepressjournal.in/business/rupee-sinks-21-paise-to-93-dollar-strength-casts-a-shadow-over-christmas-celebrations"
+  },
+  {
+   "asset": "Nikkei 225",
+   "value": "60,662 (24 Dec)",
+   "pct": 0.3,
+   "impact": "Neutral",
+   "note": "Edged up from 60,482 on 18 Dec; a dip on the US chip-export bill was recovered after the US–China trade truce was extended to July 2027.",
+   "source": "https://www.lse.co.uk/news/asia-report-stocks-rise-as-us-china-trade-truce-extension-lifts-sentiment-p90b3g37hz8dxwk.html"
+  },
+  {
+   "asset": "Hang Seng",
+   "value": "22,697 (24 Dec, half-day)",
+   "pct": 3.14,
+   "impact": "Positive",
+   "note": "Up from 22,006 on 18 Dec, recovering from an 18-month low on the US–China trade-truce extension; Asian markets rose while India fell, so the week's selling was largely home-grown.",
+   "source": "https://www.ad-hoc-news.de/boerse/news/marktberichte/hang-seng-closes-0-46-prozent-higher-at-22-697-41-on-christmas-eve/70699145"
+  }
+ ]
+}
