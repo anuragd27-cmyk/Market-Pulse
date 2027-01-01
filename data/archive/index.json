@@ -131,5 +131,11 @@
    "headline": "Nifty ended the year-turn week flat (−0.02% to 25,275.5) and Sensex −0.03%, but the Smallcap 100 fell 2.06% and 297 Nifty 500 stocks fell against 198 that rose, as index and F&O changes, oil above $90 and stock-specific shocks hit smaller names while FIIs bought a net ₹6,469 Cr."
   }
  ],
- "monthly": []
+ "monthly": [
+  {
+   "id": "2026-12",
+   "label": "December 2026",
+   "headline": "Nifty fell 3.2% and Sensex 3.3% in December as a surprise RBI rate hike, a hawkish US Fed and oil near $90 weighed; only 160 of the Nifty 500 rose while 336 fell, and pharma (+5.3%) was the one clear winner."
+  }
+ ]
 }
